@@ -1,0 +1,10 @@
+streamlit
+yfinance
+pandas
+pandas_ta
+FinanceDataReader
+requests
+beautifulsoup4
+matplotlib
+openpyxl
+lxml
